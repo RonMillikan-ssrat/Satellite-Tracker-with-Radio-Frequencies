@@ -259,6 +259,7 @@ last-used catalog is loaded.
 | Russian weather | `NAME=METEOR-M`, `NAME=ELEKTRO-L` (CelesTrak publishes no elements for Arktika-M) | Meteor-M LRPT on 137 MHz is receivable with an RTL-SDR |
 | Russian & Chinese (all active) | `GROUP=active`, filtered by SATCAT owner `CIS` or `PRC` | Downloads the active SATCAT too (a few MB) |
 | Constellation: Starlink, OneWeb, Kuiper, Qianfan, Guowang | `GROUP=starlink`, `oneweb`, `kuiper`, `qianfan`, `hulianwang` | Visual only; Ku/Ka-band downlinks |
+| Constellation: ICEYE (SAR) | `NAME=ICEYE` | Visual only; X-band SAR payload, S-band TT&C. Customer-renamed satellites (e.g. XR-1) aren't matched |
 
 Rocket bodies and debris are dropped. When more than 60 satellites are in
 view, the sky map switches to small unlabeled dots and shows the track and

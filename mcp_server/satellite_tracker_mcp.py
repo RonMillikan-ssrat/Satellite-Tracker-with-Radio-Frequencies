@@ -108,7 +108,7 @@ def list_catalogs() -> dict:
     CelesTrak sources) and which one is loaded now, with its satellite count
     and data age. Catalogs: amateur, russian-weather (Meteor-M 137 MHz LRPT),
     russia-china (all active Russian/Chinese satellites), and constellations
-    (starlink, oneweb, kuiper, qianfan, hulianwang)."""
+    (starlink, oneweb, kuiper, qianfan, hulianwang, iceye)."""
     return _request("GET", "/catalogs")
 
 

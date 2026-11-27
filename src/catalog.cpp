@@ -25,6 +25,14 @@ const QList<SatelliteCatalog>& SatelliteCatalog::all() {
          "Qianfan / Thousand Sails", {"GROUP=qianfan"}, {}},
         {"hulianwang", "Constellation: Guowang (China)",
          "China SatNet Guowang / Hulianwang", {"GROUP=hulianwang"}, {}},
+        // ICEYE has no CelesTrak group; NAME= matches every "ICEYE-Xnn" object,
+        // so new launches appear once CelesTrak renames them from "OBJECT x".
+        // Satellites sold to customers and renamed (e.g. XR-1, ex-ICEYE-X10)
+        // won't match; add them with "CATNR=..." if wanted.
+        {"iceye", "Constellation: ICEYE (SAR)",
+         "ICEYE X-band SAR microsatellites (X-band payload, S-band TT&C; "
+         "not receivable with an RTL-SDR)",
+         {"NAME=ICEYE"}, {}},
     };
     return catalogs;
 }
